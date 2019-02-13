@@ -1,3 +1,5 @@
+2/13/19
+
 Today our group met to further discuss our project, and to break it up into parts. We're creating something that requires a front end and back end, which can constitute as two jobs. We can also relegate documentation as a job, as well as UI development. The jobs are as follows:
 
 Front End - Lucas Andrew
