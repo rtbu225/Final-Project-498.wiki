@@ -1,4 +1,4 @@
-To access the website, go to: https://cs498project.000webhostapp.com/project.html
+To access the website, go to: cs498project.epizy.com/project.html
 
 When you have arrived, you should see a login page. If you have an account, log in with your credentials. If not, you will need to create an account by clicking on the provided link. (Account creation is currently in development and is not available.)
 
